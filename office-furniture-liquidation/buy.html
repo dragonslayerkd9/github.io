@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Furniture | ReSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">ReSpace</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sell.html">Sell</a></li>
+                <li><a href="buy.html">Buy</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="buy-hero">
+            <div class="container">
+                <a href="index.html" class="back-link">← Back to home</a>
+                <h1>Furnish Your Office</h1>
+                <p class="section-intro">Office packages, instant quotes, or build your own. We make it simple.</p>
+            </div>
+        </section>
+
+        <!-- Office Packages -->
+        <section class="packages-section">
+            <div class="container">
+                <h2>Office Packages</h2>
+                <p class="section-intro">Pre-built solutions for every size. Mix of desks, chairs, tables & more.</p>
+                <div class="packages-grid">
+                    <div class="package-card">
+                        <div class="package-badge">Starter</div>
+                        <h3>Small Office</h3>
+                        <p class="package-desc">5–10 person space</p>
+                        <ul class="package-includes">
+                            <li>5 desks</li>
+                            <li>6 chairs</li>
+                            <li>1 conference table</li>
+                            <li>2 file cabinets</li>
+                        </ul>
+                        <p class="package-price">From $2,499</p>
+                        <a href="#furnish-quote" class="btn btn-primary btn-small">Get Quote</a>
+                    </div>
+                    <div class="package-card">
+                        <div class="package-badge">Popular</div>
+                        <h3>Growing Team</h3>
+                        <p class="package-desc">15–25 person space</p>
+                        <ul class="package-includes">
+                            <li>15 desks</li>
+                            <li>18 chairs</li>
+                            <li>2 conference tables</li>
+                            <li>5 file cabinets</li>
+                            <li>Reception desk</li>
+                        </ul>
+                        <p class="package-price">From $7,499</p>
+                        <a href="#furnish-quote" class="btn btn-primary btn-small">Get Quote</a>
+                    </div>
+                    <div class="package-card">
+                        <div class="package-badge">Enterprise</div>
+                        <h3>Full Floor</h3>
+                        <p class="package-desc">50+ person space</p>
+                        <ul class="package-includes">
+                            <li>50+ desks</li>
+                            <li>60+ chairs</li>
+                            <li>5+ conference tables</li>
+                            <li>Cubicles available</li>
+                            <li>Full fit-out</li>
+                        </ul>
+                        <p class="package-price">From $18,999</p>
+                        <a href="#furnish-quote" class="btn btn-primary btn-small">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote to Furnish Calculator -->
+        <section id="furnish-quote" class="furnish-quote-section">
+            <div class="container">
+                <div class="quote-form-card">
+                    <h2>Quote to Furnish Calculator</h2>
+                    <p class="section-intro">Get a rough estimate. Final quote depends on specific items.</p>
+                    <form id="furnish-quote-form" class="quote-form">
+                        <div class="form-group">
+                            <label for="furnish-location">Location / Address *</label>
+                            <input type="text" id="furnish-location" name="location" placeholder="City, State or full address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="furnish-sqft">Office square footage *</label>
+                            <input type="number" id="furnish-sqft" name="sqft" placeholder="e.g., 5000" min="100" max="100000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="furnish-quality">Quality of furniture</label>
+                            <select id="furnish-quality" name="quality">
+                                <option value="fair">Fair – Budget-friendly, functional</option>
+                                <option value="good" selected>Good – Balanced quality & price</option>
+                                <option value="excellent">Excellent – Premium, like-new</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Get Furnish Quote</button>
+                    </form>
+                    <div id="furnish-quote-result" class="quote-result hidden">
+                        <div class="quote-result-header">
+                            <span class="quote-label">Estimated cost to furnish</span>
+                            <div id="furnish-quote-amount" class="quote-amount"></div>
+                        </div>
+                        <div id="furnish-quote-details" class="quote-details"></div>
+                        <p class="quote-disclaimer">Estimate based on typical office density. Contact us for a detailed quote.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Options -->
+        <section class="buy-options">
+            <div class="container">
+                <h2>What's Next?</h2>
+                <div class="buy-options-grid">
+                    <a href="inventory.html" class="buy-option-card">
+                        <span class="buy-option-icon">📋</span>
+                        <h3>View Inventory</h3>
+                        <p>Browse our current stock. Pick individual items at listed prices.</p>
+                        <span class="buy-option-cta">Browse now →</span>
+                    </a>
+                    <a href="#custom-package" class="buy-option-card">
+                        <span class="buy-option-icon">🔧</span>
+                        <h3>Build Custom Package</h3>
+                        <p>Add the types of furniture you need. We'll quote your custom build.</p>
+                        <span class="buy-option-cta">Build your package →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Build Custom Package -->
+        <section id="custom-package" class="custom-package-section">
+            <div class="container">
+                <div class="quote-form-card">
+                    <h2>Build Custom Package</h2>
+                    <p class="section-intro">Add furniture types and quantities. We'll provide a rough quote.</p>
+                    <div class="custom-package-form">
+                        <div class="custom-package-items">
+                            <div class="custom-package-row">
+                                <label for="qty-desks">Desks <span class="item-price">($200 ea.)</span></label>
+                                <div class="quantity-controls">
+                                    <button type="button" class="qty-btn" data-item="desks" data-dir="-" aria-label="Decrease desks">−</button>
+                                    <input type="number" id="qty-desks" value="0" min="0" max="999" aria-label="Desks quantity">
+                                    <button type="button" class="qty-btn" data-item="desks" data-dir="+" aria-label="Increase desks">+</button>
+                                </div>
+                            </div>
+                            <div class="custom-package-row">
+                                <label for="qty-chairs">Chairs <span class="item-price">($120 ea.)</span></label>
+                                <div class="quantity-controls">
+                                    <button type="button" class="qty-btn" data-item="chairs" data-dir="-" aria-label="Decrease chairs">−</button>
+                                    <input type="number" id="qty-chairs" value="0" min="0" max="999" aria-label="Chairs quantity">
+                                    <button type="button" class="qty-btn" data-item="chairs" data-dir="+" aria-label="Increase chairs">+</button>
+                                </div>
+                            </div>
+                            <div class="custom-package-row">
+                                <label for="qty-tables">Conference Tables <span class="item-price">($600 ea.)</span></label>
+                                <div class="quantity-controls">
+                                    <button type="button" class="qty-btn" data-item="tables" data-dir="-" aria-label="Decrease tables">−</button>
+                                    <input type="number" id="qty-tables" value="0" min="0" max="999" aria-label="Tables quantity">
+                                    <button type="button" class="qty-btn" data-item="tables" data-dir="+" aria-label="Increase tables">+</button>
+                                </div>
+                            </div>
+                            <div class="custom-package-row">
+                                <label for="qty-cubicles">Cubicles / Workstations <span class="item-price">($300 ea.)</span></label>
+                                <div class="quantity-controls">
+                                    <button type="button" class="qty-btn" data-item="cubicles" data-dir="-" aria-label="Decrease cubicles">−</button>
+                                    <input type="number" id="qty-cubicles" value="0" min="0" max="999" aria-label="Cubicles quantity">
+                                    <button type="button" class="qty-btn" data-item="cubicles" data-dir="+" aria-label="Increase cubicles">+</button>
+                                </div>
+                            </div>
+                            <div class="custom-package-row">
+                                <label for="qty-storage">File Cabinets / Storage <span class="item-price">($100 ea.)</span></label>
+                                <div class="quantity-controls">
+                                    <button type="button" class="qty-btn" data-item="storage" data-dir="-" aria-label="Decrease storage">−</button>
+                                    <input type="number" id="qty-storage" value="0" min="0" max="999" aria-label="Storage quantity">
+                                    <button type="button" class="qty-btn" data-item="storage" data-dir="+" aria-label="Increase storage">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="custom-package-summary" class="custom-package-summary" aria-live="polite"></div>
+                        <div class="custom-package-total">
+                            <span class="total-label">Estimated total</span>
+                            <span id="custom-package-total" class="total-amount">$0</span>
+                        </div>
+                        <p class="custom-package-note">Prices are estimates. Final quote based on condition and availability.</p>
+                        <a href="sell.html#contact" id="custom-quote-btn" class="btn btn-primary" aria-disabled="true">Request Custom Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 ReSpace. All rights reserved.</p>
+            <p>Office furniture liquidation made simple</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="furnish-quote.js"></script>
+</body>
+</html>

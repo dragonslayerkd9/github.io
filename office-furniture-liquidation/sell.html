@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Your Furniture | ReSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">ReSpace</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sell.html">Sell</a></li>
+                <li><a href="buy.html">Buy</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-sell">
+            <div class="container hero-content">
+                <a href="index.html" class="back-link">← Back to home</a>
+                <h1>Sell Your Office Furniture</h1>
+                <p class="hero-subtitle">We buy entire office inventories. Enter your details below for an instant liquidation quote.</p>
+            </div>
+        </section>
+
+        <section id="quote" class="quote-generator">
+            <div class="container">
+                <div class="quote-form-card">
+                    <h2>Instant Liquidation Quote</h2>
+                    <p class="section-intro">Get an estimated offer in seconds. Final quote subject to on-site assessment.</p>
+                    <form id="quote-form" class="quote-form">
+                        <div class="form-group">
+                            <label for="sqft">Office square footage *</label>
+                            <input type="number" id="sqft" name="sqft" placeholder="e.g., 5000" min="100" max="500000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Property address *</label>
+                            <input type="text" id="address" name="address" placeholder="Street, City, State ZIP" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Generate Quote</button>
+                    </form>
+                    <div id="quote-result" class="quote-result hidden">
+                        <div class="quote-result-header">
+                            <span class="quote-label">Your estimated offer</span>
+                            <div id="quote-amount" class="quote-amount"></div>
+                        </div>
+                        <div id="quote-details" class="quote-details"></div>
+                        <p class="quote-disclaimer">This is an estimate for removal. We'll contact you to schedule an on-site assessment. Final offer may vary based on condition and inventory.</p>
+                        <a href="sell.html#contact" class="btn btn-primary">Schedule Assessment</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <h2>How It Works</h2>
+                <p class="section-intro">Simple, transparent liquidation process</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">1</div>
+                        <h3>Get Your Quote</h3>
+                        <p>Enter your square footage and address for an instant estimate.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">2</div>
+                        <h3>On-Site Assessment</h3>
+                        <p>We visit your space to assess condition and inventory. No obligation.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">3</div>
+                        <h3>We Buy & Remove</h3>
+                        <p>Accept our offer, and we handle pickup and removal. Done.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Questions? Get in Touch</h2>
+                <p class="section-intro">Prefer to talk? We'll respond within 24 hours.</p>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Tell us about your space *</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Square footage, address, timeline, special items..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 ReSpace. All rights reserved.</p>
+            <p>Office furniture liquidation made simple</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="quote.js"></script>
+</body>
+</html>

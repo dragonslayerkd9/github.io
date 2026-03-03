@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Inventory | ReSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">ReSpace</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sell.html">Sell</a></li>
+                <li><a href="buy.html">Buy</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="admin-page">
+        <div class="container">
+            <h1>Manage Inventory</h1>
+            <p class="admin-subtitle">Add or remove items from the public inventory. <a href="#" id="logout-btn" class="admin-logout">Log out</a></p>
+
+            <div class="admin-add-section">
+                <h2 id="form-title">Add Item</h2>
+                <form id="add-item-form" class="admin-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="add-name">Item name *</label>
+                            <input type="text" id="add-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="add-category">Category</label>
+                            <select id="add-category">
+                                <option value="desks">Desks</option>
+                                <option value="chairs">Chairs</option>
+                                <option value="tables">Tables</option>
+                                <option value="cubicles">Cubicles</option>
+                                <option value="storage">Storage</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="add-description">Description</label>
+                        <input type="text" id="add-description" placeholder="e.g., Solid oak, 72\" x 72\"...">
+                    </div>
+                    <div class="form-group">
+                        <label>Images</label>
+                        <div id="image-inputs">
+                            <div class="image-input-row">
+                                <input type="text" class="add-image-url" placeholder="Image URL (paste link)">
+                                <span class="image-input-or">or</span>
+                                <input type="file" class="add-image-file" accept="image/*">
+                            </div>
+                        </div>
+                        <button type="button" id="add-another-image" class="btn btn-small btn-secondary" style="margin-top: 0.5rem;">+ Add another image</button>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="add-condition">Condition</label>
+                            <select id="add-condition">
+                                <option value="excellent">Excellent</option>
+                                <option value="good">Good</option>
+                                <option value="fair">Fair</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="add-price">Price *</label>
+                            <input type="text" id="add-price" placeholder="e.g., 149 or 89 ea." required>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary" id="form-submit-btn">Add Item</button>
+                        <button type="button" class="btn btn-secondary" id="form-cancel-btn" style="display: none;">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="admin-list-section">
+                <h2>Current Inventory</h2>
+                <div id="admin-inventory-list" class="admin-inventory-list"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="inventory-data.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

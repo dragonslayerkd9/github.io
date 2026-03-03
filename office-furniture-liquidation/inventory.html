@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | ReSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">ReSpace</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sell.html">Sell</a></li>
+                <li><a href="buy.html">Buy</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <a href="buy.html" class="back-link">← Back to Buy</a>
+                <h1>Current Inventory</h1>
+                <p>Quality used office furniture at liquidation prices. All items are inspected and in good working condition.</p>
+                <div class="inventory-controls">
+                    <div class="filter-group">
+                        <label for="category-filter">Category:</label>
+                        <select id="category-filter">
+                            <option value="all">All Items</option>
+                            <option value="desks">Desks</option>
+                            <option value="chairs">Chairs</option>
+                            <option value="tables">Tables</option>
+                            <option value="cubicles">Cubicles</option>
+                            <option value="storage">Storage</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="condition-filter">Condition:</label>
+                        <select id="condition-filter">
+                            <option value="all">All Conditions</option>
+                            <option value="excellent">Excellent</option>
+                            <option value="good">Good</option>
+                            <option value="fair">Fair</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="inventory-list">
+            <div class="container">
+                <div class="inventory-grid-full" id="inventory-container"></div>
+            </div>
+        </section>
+
+        <section class="inventory-cta-section">
+            <div class="container">
+                <p>Don't see what you need? We receive new inventory weekly. <a href="sell.html#contact">Contact us</a> to describe what you're looking for.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 ReSpace. All rights reserved.</p>
+            <p>Office furniture liquidation made simple</p>
+        </div>
+    </footer>
+
+    <div id="gallery-modal" class="gallery-modal">
+        <div class="gallery-content">
+            <button id="gallery-close" class="gallery-close">&times;</button>
+            <button id="gallery-prev" class="gallery-nav gallery-prev">‹</button>
+            <img id="gallery-img" src="" alt="">
+            <button id="gallery-next" class="gallery-nav gallery-next">›</button>
+            <p id="gallery-caption" class="gallery-caption"></p>
+            <p id="gallery-counter" class="gallery-counter"></p>
+        </div>
+    </div>
+
+    <script src="inventory-data.js"></script>
+    <script src="inventory-render.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
